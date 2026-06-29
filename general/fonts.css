@@ -1,0 +1,34 @@
+@font-face {
+  font-family: RobotoMedium;
+  src: url(../fonts/Roboto/static/Roboto-Medium.ttf);
+}
+
+@font-face {
+  font-family: Intersemibold600;
+  src: url(../fonts/Inter/static/Inter_18pt-SemiBold.ttf);
+}
+
+@font-face {
+  font-family: Interregular;
+  src: url(../fonts/Inter/static/Inter_18pt-Regular.ttf);
+}
+
+@font-face {
+  font-family: Intermedium;
+  src: url(../fonts/Inter/static/Inter_18pt-Medium.ttf);
+}
+
+@font-face {
+  font-family: InterBold;
+  src: url(../fonts/Inter/static/Inter_18pt-Bold.ttf);
+}
+ 
+@font-face{
+  font-family: Rubik;
+  src: url(../fonts/Rubik/Rubik-VariableFont_wght.ttf);
+}
+
+@font-face{
+  font-family: Dynalight;
+  src: url(../fonts/Dynalight/Dynalight-Regular.ttf);
+}

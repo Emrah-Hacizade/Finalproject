@@ -1,0 +1,209 @@
+@import url(../general/reset.css);
+@import url(../general/fonts.css);
+@import url(../general/general.css);
+@import url(../global/global.css);
+@import url(../global/variable.css);
+
+/* Ekranın daşmaması və təbii axın üçün */
+
+
+a {
+  text-decoration: none;
+}
+
+/* --- HEADER STRUCTURA --- */
+.container-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  min-height: 84px;
+  width: 100%;           
+  padding: 0 40px;       /* Loqo və Login düymələrinin tam kənara yapışmaması üçün */
+  box-sizing: border-box;
+}
+
+.logo {
+  font-family: var(--font-Rubik), sans-serif;
+  font-size: 28px;
+  font-weight: 700;
+}
+
+.nav-link {
+  font-family: var(--font-robotomedium), sans-serif;
+  color: var(--primary-black);
+  font-weight: 700;
+  font-size: 15px;
+  line-height: 26px;
+  letter-spacing: -0.1px;
+  display: inline-block; 
+}
+
+.nav-list {
+  display: flex;
+  gap: 30px;
+  list-style: none; 
+}
+
+.header-login {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.nav-link.active {
+  color: var(--secondary-red); 
+}
+
+/* --- MAIN CONTENT & SUPPORT (Figma Ölçüləri) --- */
+.support-page {
+  font-family: var(--font-robotomedium), sans-serif;
+  padding: 80px 20px;    /* Yuxarı və aşağıdan təbii məsafə */
+  display: flex;
+  justify-content: center;
+}
+
+/* Figma-da göy çərçivəyə alınan 854px genişlikdəki blok */
+.support-container {
+  max-width: 854px; 
+  width: 100%;
+}
+
+.support-title {
+  font-size: 60px;
+  font-weight: 700;
+  color: var(--primary-black);
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.support-subtitle {
+  font-family: var(--font-robotomedium), sans-serif;
+  font-weight: 400;
+  font-size: 19px;
+  line-height: 32px;
+  color: var(--color-soft-gray);
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.support-text {
+  font-family: var(--font-robotomedium), sans-serif;
+  font-weight: 400;
+  font-size: 17px;
+  line-height: 29px;
+  color: var(--color-soft-gray);
+  margin-bottom: 24px;
+}
+
+.support-header {
+  font-family: var(--font-robotomedium), sans-serif;
+  font-size: 19px;
+  font-weight: 700;
+  color: var(--primary-black);
+  margin-top: 35px;
+  margin-bottom: 16px;
+}
+
+.support-list {
+  list-style-type: disc; 
+  padding-left: 20px;    
+  margin-bottom: 24px;
+}
+
+.support-list li {
+  font-size: 15px;
+  line-height: 26px;
+  color: var(--color-soft-gray);
+  margin-bottom: 12px; 
+}
+
+/* --- FOOTER STRUCTURA --- */
+.footer {
+  background-color: var(--primary-black);
+  padding: 64px 0; 
+  width: 100%;
+  margin-top: 60px; /* Yazılardan sonra təbii bir nəfəs boşluğu */
+}
+
+/* Footer daxilindəki məzmunun 1200px-də mərkəzlənməsi */
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  box-sizing: border-box;
+}
+
+.section-common {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start; 
+  flex-wrap: wrap;
+}
+
+.section-left {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.footer-header {
+  font-family: var(--font-Rubik), sans-serif;
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--white-two);
+}
+
+.logo-title {
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+}
+
+.section-prg {
+  font-family: var(--font-Interregular), sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 20px;
+  color: var(--primary-white);
+  max-width: 274px;
+}
+
+.company {
+  display: flex;
+  flex-direction: column;
+  min-width: 160px;
+  gap: 6px;
+}
+
+.prg {
+  font-family: var(--font-robotomedium), sans-serif;
+  color: var(--color-gray);
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 26px;
+  margin-bottom: 10px; 
+}
+
+.txt {
+  font-family: var(--font-robotomedium), sans-serif;
+  color: var(--primary-white);
+  font-size: 14px;
+  line-height: 20px;
+}
+
+.footer-links-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px; 
+}
+
+.section-right {
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+  flex-wrap: wrap;
+}
