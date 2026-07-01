@@ -1,6 +1,6 @@
-@import url(../general/reset.css);
-@import url(../general/fonts.css);
-@import url(../general/general.css);
+@import url(../global/reset.css);
+@import url(../global/fonts.css);
+@import url(../global/general.css);
 @import url(../global/global.css);
 @import url(../global/variable.css);
 

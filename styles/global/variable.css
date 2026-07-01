@@ -1,5 +1,12 @@
-:root{
-    --primary-white:#F0FBF3;
+:root {
+    --font-roboto: 'Roboto', sans-serif;
+
+    /* colors */
+    --primary-text-color: #161C2D;
+    --primary-white-color: #FFFFFF;
+    --section-screen-background: #F4F7FA;
+
+        --primary-white:#F0FBF3;
     --color-border:#E7E9ED;
     --primary-black:#161C2D;
     --secondary-red:#FB6D45;
@@ -14,3 +21,5 @@
     --Soft-Gray:#F4F7FA;
     --color-soft-gray:#696B6E;
 }
+
+
